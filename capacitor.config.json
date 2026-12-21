@@ -1,0 +1,9 @@
+{
+  "appId": "com.soulofmusic.game",
+  "appName": "Soul of Music",
+  "webDir": "www",
+  "backgroundColor": "#0b0420",
+  "android": {
+    "allowMixedContent": false
+  }
+}
